@@ -17,7 +17,7 @@ SRC_URI    +=  "file://vendor/qcom/opensource/graphics-kernel/"
 
 KERNEL_VERSION = "${@get_kernelversion_file("${STAGING_KERNEL_BUILDDIR}")}"
 
-S = "${WORKDIR}/vendor/qcom/opensource/graphics-kernel"
+S = "${UNPACKDIR}/vendor/qcom/opensource/graphics-kernel"
 
 do_configure[noexec] = "1"
 
